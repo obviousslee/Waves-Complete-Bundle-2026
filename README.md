@@ -7,7 +7,7 @@
 
 ---
 
-## [![Download Button](https://img.shields.io/badge/DOWNLOAD-Waves%20Complete%20Bundle%202026-brightgreen?style=for-the-badge&logo=download&logoColor=white)](https://direct-ee.com/waves-complete-crack)
+## [![Download Button](https://img.shields.io/badge/DOWNLOAD-Waves%20Complete%20Bundle%202026-brightgreen?style=for-the-badge&logo=download&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
